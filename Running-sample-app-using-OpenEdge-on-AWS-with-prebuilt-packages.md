@@ -1,6 +1,7 @@
 ### Requirements
 * Progress Configuration File (progress.cfg)
 * Key Pair .PEM file (sshkey.pem)
+* [optional] Additional files to deploy
 
 ### Steps
 1. Access the AWS Cloud9 console at https://console.aws.amazon.com/cloud9/home/.

@@ -17,5 +17,5 @@
 1. Edit Private Bucket name in script download_and_deploy.sh.
 1. RUN `chmod +x download_and_deploy.sh`
 1. RUN `./download_and_deploy.sh`
-1. Run the OpenEdge on AWS Quick Start using the CloudFormation wizard
+1. Run the [OpenEdge on AWS Quick Start](https://aws.amazon.com/quickstart/architecture/progress-openedge/) using the CloudFormation wizard 
 

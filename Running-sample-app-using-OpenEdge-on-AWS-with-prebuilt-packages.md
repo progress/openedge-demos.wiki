@@ -18,5 +18,6 @@
 1. RUN `mkdir -p ~/environment/files_to_include/`
 1. Copy progress.cfg and sshkey.pem and additional files to deploy to ~/environment/files_to_include/ (Example: deploy.sh, setReplSets.sh and properties folder)
 1. RUN `~/environment/openedge-demos/sports-app/scripts/setup_prebuilt.sh <public-bucket-name> <private-bucket-name>`
+1. Update PublicBucket and PrivateBucket in ~/environment/openedge-demos/sports-app/scripts/create_deployment.sh 
 1. RUN `~/environment/openedge-demos/sports-app/scripts/create_deployment.sh`
 
